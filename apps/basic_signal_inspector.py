@@ -18,7 +18,7 @@ class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
         self.setWindowTitle("Basic Signal Inspector")
-        self.setMinimumSize(900, 600)
+        self.setMinimumSize(600, 400)
         self.showMaximized()
         
         # Initialize the data context (handoff)
